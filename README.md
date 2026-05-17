@@ -18,4 +18,12 @@ This repository contains LP-VI practical implementations for B.E Computer Engine
 ## Goal
 Learning concepts through practical implementation and hands-on experimentation.
 
-Made with 💻 by Kartik Ahire
+## Repository Structure
+📂 HPC++  
+📘 Machine Learning Notebooks  
+📊 Datasets  
+🧪 Practical Experiments  
+
+## Author
+Kartik Ahire
+B.E Computer Engineering
